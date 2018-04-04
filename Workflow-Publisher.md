@@ -1,5 +1,3 @@
-# Workflow Publisher
-
 Tutta questa documentazione fa riferimento al codice presente nel branch `rm-publisher`.
 
 ## Requisiti installazione RTD
