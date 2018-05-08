@@ -1,4 +1,4 @@
-Tutta questa documentazione fa riferimento al codice presente nel branch `rm-publisher`.
+Tutta questa documentazione fa riferimento al codice presente nel branch `italia-2.3.11`.
 
 ## Requisiti installazione RTD
 
