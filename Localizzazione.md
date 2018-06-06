@@ -13,7 +13,7 @@ Upload il po dell'inglese su transifex qua https://www.transifex.com/italia/docs
 Una volta tradotto l'italiano sempre da https://www.transifex.com/italia/docsitaliait/djangopo/ se si schiaccia sopra alla traduzione italiana scarichiamo il file tramite il link "Download for use".
 
 ```
-cp for_use_docsitaliait_djangopo_it.po readthedocs/locale/it/LC_MESSAGES/django.po
+cp for_use_docsitaliait_djangopo_it.po locale/it/LC_MESSAGES/django.po
 django-admin compilemessages -l it
 ```
 Committiamo i .po e .mo modificati.
