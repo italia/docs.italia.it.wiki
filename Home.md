@@ -1,4 +1,4 @@
 Welcome to the docs.italia.it wiki!
 
-* [Workflow publisher](WorkflowPublisher)
+* [Creazione di nuove organizzazioni e publisher](Creazione-di-nuove-organizzazioni-e-publisher)
 * [Localizzazione](Localizzazione)
