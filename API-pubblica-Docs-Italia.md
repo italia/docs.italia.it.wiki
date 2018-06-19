@@ -74,3 +74,78 @@ Torna un documento dato il suo slug
     "tags": ['tre-civette']
 }
 ```
+
+## Versioni attive di un documento
+
+* GET /{slug}/active_versions/
+
+Torna le versioni attive di un documento
+
+```
+{
+    "versions": [
+        {
+            "active": true,
+            "built": true,
+            "downloads": {
+                "epub": "//docs-italia.teamdigitale.it/projects/api-anagrafe-tre-civette-doc/downloads/epub/master/",
+                "htmlzip": "//docs-italia.teamdigitale.it/projects/api-anagrafe-tre-civette-doc/downloads/htmlzip/master/",
+                "pdf": "//docs-italia.teamdigitale.it/projects/api-anagrafe-tre-civette-doc/downloads/pdf/master/"
+            },
+            "id": 829,
+            "identifier": "origin/master",
+            "project": {
+                "canonical_url": "https://docs-italia.teamdigitale.it/comune-di-tre-civette-sul-como/anagrafe-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc/en/bozza/",
+                "default_branch": "",
+                "default_version": "bozza",
+                "description": "",
+                "documentation_type": "sphinx",
+                "id": 28,
+                "language": "en",
+                "name": "api-anagrafe-tre-civette-doc",
+                "programming_language": "words",
+                "repo": "https://github.com/comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc.git",
+                "repo_type": "git",
+                "slug": "api-anagrafe-tre-civette-doc",
+                "users": [
+                    16
+                ]
+            },
+            "slug": "master",
+            "type": "branch",
+            "verbose_name": "master"
+        },
+        {
+            "active": true,
+            "built": true,
+            "downloads": {
+                "epub": "//docs-italia.teamdigitale.it/projects/api-anagrafe-tre-civette-doc/downloads/epub/bozza/",
+                "htmlzip": "//docs-italia.teamdigitale.it/projects/api-anagrafe-tre-civette-doc/downloads/htmlzip/bozza/",
+                "pdf": "//docs-italia.teamdigitale.it/projects/api-anagrafe-tre-civette-doc/downloads/pdf/bozza/"
+            },
+            "id": 828,
+            "identifier": "master",
+            "project": {
+                "canonical_url": "https://docs-italia.teamdigitale.it/comune-di-tre-civette-sul-como/anagrafe-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc/en/bozza/",
+                "default_branch": "",
+                "default_version": "bozza",
+                "description": "",
+                "documentation_type": "sphinx",
+                "id": 28,
+                "language": "en",
+                "name": "api-anagrafe-tre-civette-doc",
+                "programming_language": "words",
+                "repo": "https://github.com/comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc.git",
+                "repo_type": "git",
+                "slug": "api-anagrafe-tre-civette-doc",
+                "users": [
+                    16
+                ]
+            },
+            "slug": "bozza",
+            "type": "branch",
+            "verbose_name": "bozza"
+        }
+    ]
+}
+```
