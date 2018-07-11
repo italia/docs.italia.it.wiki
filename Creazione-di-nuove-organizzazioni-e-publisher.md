@@ -6,7 +6,7 @@ L’ente crea un’organizzazione su GitHub e aggiunge un repository di configur
 
 Requisiti delle organizzazioni:
 
-* Per poter importare i repository di una organizzazione un utente deve rendere **pubblica** la propria appartenenza all’organizzazione. Per controllare l’appartenenza bisogna visitare questo indirizzo **https://github.com/orgs/`nome-org`/people** avendo cura di sostituire `nome-org` con il nome della propria organizzazione. L’appartenenza ad una organizzazione è pubblica quando in corrispondenza del proprio nome compare nella tabella la scritta **`Public`** e non `Private`.
+* Per poter importare i repository di una organizzazione un **utente deve rendere pubblica la propria appartenenza all’organizzazione**. Per controllare l’appartenenza bisogna visitare questo indirizzo **https://github.com/orgs/`nome-org`/people** avendo cura di sostituire `nome-org` con il nome della propria organizzazione. L’appartenenza ad una organizzazione è pubblica quando in corrispondenza del proprio nome compare nella tabella la scritta **`Public`** e non `Private`.
 * Per permettere ad un utente membro di importare i repository di una organizzazione nei settings di questa su github sotto `Third-party access` **https://github.com/organizations/`nome-org`/settings/oauth_application_policy** bisogna rimuovere ogni restrizione: come `Policy` ci deve essere **`No restrictions`**.
 
 Una volta effettuati i passi descritti, l’ente può procedere alle richiesta di approvazione.
