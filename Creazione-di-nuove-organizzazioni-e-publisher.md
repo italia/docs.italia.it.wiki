@@ -17,7 +17,7 @@ Agli amministratori<sup id="a1">[1](#n1)</sup> di Docs Italia arriva la richiest
 
 Gli amministratori di Docs Italia devono:
 
-* Creare dall’interfaccia di amministrazione https://docs-italia.teamdigitale.it/admin/docsitalia/publisher/add/ un nuovo Publisher, che gestisce l’organizzazione su GitHub che pubblica su Docs Italia. Al momento, possiamo dire che publisher e organizzazione hanno una corrispondenza di 1:1, che possono avere più utenti GitHub al suo interno (si pensi a github.com/italia).
+* Creare dall’interfaccia di amministrazione https://docs-italia-staging.teamdigitale.it/admin/docsitalia/publisher/add/ un nuovo Publisher, che gestisce l’organizzazione su GitHub che pubblica su Docs Italia. Al momento, possiamo dire che publisher e organizzazione hanno una corrispondenza di 1:1, che possono avere più utenti GitHub al suo interno (si pensi a github.com/italia).
 
 * Il Publisher deve avere un nome, uno slug uguale al **nome dell’organizzazione** nel formato visibile nell’URL di GitHub (es: citta-metropolitana-amba-raba) ed il flag `attivo` segnato<sup id="a2">[2](#n2)</sup> 
 
