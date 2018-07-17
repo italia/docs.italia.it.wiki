@@ -1,4 +1,4 @@
-Per poter avere l'integrazione con Github bisogna prima creare una applicazione Oauth a questo indirizzo: [https://github.com/settings/applications/new](https://github.com/settings/applications/new).
+Per poter avere l'integrazione con Github bisogna prima creare una applicazione OAuth a questo indirizzo: [https://github.com/settings/applications/new](https://github.com/settings/applications/new).
 
 Nella configurazione `Authorization callback URL` bisogna mettere dopo il proprio dominio il path `/accounts/github/login/callback/`.
 
