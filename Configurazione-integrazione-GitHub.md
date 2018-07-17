@@ -1,0 +1,10 @@
+Per poter avere l'integrazione con Github bisogna prima creare una applicazione Oauth a questo indirizzo: [https://github.com/settings/applications/new](https://github.com/settings/applications/new).
+
+Nella configurazione `Authorization callback URL` bisogna mettere dopo il proprio dominio il path `/accounts/github/login/callback/`.
+
+Dall'admin di Django bisogna creare una nuova `Social Applications` dentro l'applicazione `Social Accounts` con i seguenti dati:
+- provider `GitHub`
+- nome come si preferisce
+- Client id, il `Client ID` restituito da Github alla creazione dell'app
+- Secret key, il `Client Secret` restituito da Github alla creazione dell'app
+- Sites, abilitarlo per il `Site` configurato per l'instanza Django (`settings.SITE_ID`)
