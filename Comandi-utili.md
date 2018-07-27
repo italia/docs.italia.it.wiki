@@ -18,4 +18,4 @@ Si può controllare la formattazione dei metadata tramite il seguente comando:
 python manage.py check_yml --yml <pathdelfile.yml> -- type {document,project,publisher}
 ```
 
-Se il path del file è una url http il file viene scaricato e parsato.
+Se il path del file è una url http il file viene scaricato automaticamente.
