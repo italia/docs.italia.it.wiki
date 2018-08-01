@@ -20,7 +20,9 @@ python manage.py check_yml --yml <pathdelfile.yml> -- type {document,project,pub
 
 Se il path del file è una url http il file viene scaricato automaticamente.
 
-## HACK: Rifare gli indici da zero
+## Rifare gli indici da zero
+
+Per ricostruire gli indici da zero bisogna eseguire i seguenti comandi:
 
 ```
 curl  -X DELETE http://localhost:9200/readthedocs
