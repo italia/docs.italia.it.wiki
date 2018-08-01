@@ -29,3 +29,12 @@ curl  -X DELETE http://localhost:9200/readthedocs
 python manage.py provision_elasticsearch --settings=readthedocs.settings.managed
 python manage.py reindex_elasticsearch --settings=readthedocs.settings.managed
 ```
+
+## Ripulire l'indice ES
+Nel caso in cui si visualizzino nei risultati di ricerca documenti non associati a publisher project 
+è possibile lanciare un comando che ripulisce l'indice:
+
+```
+python manage.py clean_es_index
+```
+Questo comando cancellerà dell'indice quei documenti che non sono associati ad alcun publisher project e rimuoverà dai database quei documenti.
