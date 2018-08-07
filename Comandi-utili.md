@@ -35,6 +35,6 @@ Nel caso in cui si visualizzino nei risultati di ricerca documenti non associati
 è possibile lanciare un comando che ripulisce l'indice:
 
 ```
-python manage.py clean_es_index
+python manage.py clean_es_index --settings=readthedocs.settings.managed
 ```
 Questo comando cancellerà dell'indice quei documenti che non sono associati ad alcun publisher project e rimuoverà dai database quei documenti.
