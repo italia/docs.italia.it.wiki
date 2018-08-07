@@ -8,10 +8,11 @@ django-admin makemessages -l en
 django-admin compilemessages -l en
 ```
 
-Upload il po dell'inglese su transifex qua https://www.transifex.com/italia/docsitaliait/djangopo/ dal bottone "Update source file". 
+Quindi fare l'upload sorgente inglese (`locale/en/LC_MESSAGES/django.po`) su [transifex](https://www.transifex.com/italia/docsitaliait/djangopo/) dal bottone `Update source file`. 
 
-Una volta tradotto l'italiano sempre da https://www.transifex.com/italia/docsitaliait/djangopo/ se si schiaccia sopra alla traduzione italiana scarichiamo il file tramite il link "Download for use".
+Una volta aggiornata la traduzione italiana si può scaricare il file aggiornato [for_use_docsitaliait_djangopo_it.po](https://www.transifex.com/italia/docsitaliait/djangopo/it/download/for_use/).
 
+Ora bisogna copiare il file scaricato nel posto corretto e compilare la traduzione italiana:
 ```
 cp for_use_docsitaliait_djangopo_it.po locale/it/LC_MESSAGES/django.po
 django-admin compilemessages -l it
