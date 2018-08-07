@@ -25,7 +25,7 @@ Se il path del file è una url http il file viene scaricato automaticamente.
 Per ricostruire gli indici da zero bisogna eseguire i seguenti comandi:
 
 ```
-curl  -X DELETE http://localhost:9200/readthedocs
+python manage.py clear_elasticsearch --settings=readthedocs.settings.managed
 python manage.py provision_elasticsearch --settings=readthedocs.settings.managed
 python manage.py reindex_elasticsearch --settings=readthedocs.settings.managed
 ```
