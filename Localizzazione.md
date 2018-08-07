@@ -1,4 +1,4 @@
-Quando cambiamo le stringhe su codice / templates / whatever dobbiamo aggiornare le stringhe traducibili, uploadare su transifex, tradurle, scaricare la traduzione italiana aggiornata e commitare il tutto. Ovviamente l'upload dei test può prescindere dalla traduzione ma è importante che in transifex le stringhe da tradurre siano sempre aggiornate.
+Quando cambiamo le stringhe su codice / templates / whatever dobbiamo aggiornare le stringhe traducibili, uploadare su transifex, tradurle, scaricare la traduzione italiana aggiornata e fare il commit nel repository del tutto. E` importante che in transifex le stringhe da tradurre siano sempre aggiornate.
 
 Aggiorniamo il source file delle traduzioni:
 
