@@ -11,6 +11,15 @@ Requisiti delle organizzazioni:
 
 Una volta effettuati i passi descritti, l’ente può procedere alle richiesta di approvazione.
 
+### Non mi vengono proposti repository da importare nella mia dashboard
+
+Per poter importare un documento in Docs Italia la tua partecipazione all'organizzazione del Publisher su GitHub deve essere pubblica. Consulta la documentazione di GitHub per scoprire come fare:
+https://help.github.com/articles/publicizing-or-hiding-organization-membership/
+
+
+***
+
+
 ## Passi da seguire per gli amministratori di Docs Italia
 
 Agli amministratori<sup id="a1">[1](#n1)</sup> di Docs Italia arriva la richiesta di autorizzazione da parte dell’ente, con i riferimenti all’organizzazione. È sufficiente che ci venga fornito l’URL dell’organizzazione GitHub (es.: https://github.com/citta-metropolitana-amba-raba), contenente il repo **`docs-italia-conf`** correttamente popolato (anche per questo si possono valutare automatismi futuri).
