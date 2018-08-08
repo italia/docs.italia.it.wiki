@@ -2,7 +2,7 @@
 
 L’ente (publisher) segue la procedura di inizializzazione descritta [qui](http://guida-docs-italia.readthedocs.io/it/latest/index/come-partecipare.html#procedure-di-autorizzazione-e-di-inizializzazione)
 
-L’ente crea un’organizzazione su GitHub e aggiunge un repository di configurazione (nome del repo **`docs-italia-conf`**) con i dati del publisher **prima** di richiedere l’autorizzazione alla pubblicazione. 
+L’ente crea un’organizzazione su GitHub e aggiunge un repository di configurazione (nome del repo **`italia-conf`**) con i dati del publisher **prima** di richiedere l’autorizzazione alla pubblicazione. 
 
 Requisiti delle organizzazioni:
 
@@ -24,7 +24,7 @@ https://help.github.com/articles/publicizing-or-hiding-organization-membership/
 
 ## Passi da seguire per gli amministratori di Docs Italia
 
-Agli amministratori<sup id="a1">[1](#n1)</sup> di Docs Italia arriva la richiesta di autorizzazione da parte dell’ente, con i riferimenti all’organizzazione. È sufficiente che ci venga fornito l’URL dell’organizzazione GitHub (es.: https://github.com/citta-metropolitana-amba-raba), contenente il repo **`docs-italia-conf`** correttamente popolato (anche per questo si possono valutare automatismi futuri).
+Agli amministratori<sup id="a1">[1](#n1)</sup> di Docs Italia arriva la richiesta di autorizzazione da parte dell’ente, con i riferimenti all’organizzazione. È sufficiente che ci venga fornito l’URL dell’organizzazione GitHub (es.: https://github.com/citta-metropolitana-amba-raba), contenente il repo **`italia-conf`** correttamente popolato (anche per questo si possono valutare automatismi futuri).
 
 Gli amministratori di Docs Italia devono:
 
