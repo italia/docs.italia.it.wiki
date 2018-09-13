@@ -1,6 +1,5 @@
-`Encoding error:`
-
-_`'ascii' codec can't decode byte 0xc3 in position 38: ordinal not in range(128)`_
+`Encoding error:
+`'ascii' codec can't decode byte 0xc3 in position 38: ordinal not in range(128)`
 
 Se durante la compilazione del documento si incorresse in questo errore probabilmente è
 necessario impostare le stringhe come unicode nel file "conf.py":
