@@ -1,3 +1,4 @@
+# Encoding error
 `Encoding error:
 `'ascii' codec can't decode byte 0xc3 in position 38: ordinal not in range(128)`
 
@@ -13,3 +14,5 @@ Ad esempio alla sezione:
 
 
 Questo va fatto per quelle stringhe che contengono caratteri speciali o lettere accentate.
+
+
