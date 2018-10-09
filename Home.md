@@ -13,3 +13,4 @@ Di seguito sono riportate alcune tematiche di processo e informazioni tecniche c
 * [Comandi utili](Comandi-utili)
 * [Configurazione integrazione GitHub](Configurazione-integrazione-GitHub)
 * [Localizzazione](Localizzazione)
+* [Gestione indici ES](Indici-ES)
