@@ -7,10 +7,11 @@ E' possibile fare un build di tutte le versioni dei progetti RTD con un comando 
 ```
 python manage.py rebuild_projects --settings=readthedocs.settings.managed
 ```
-Il comando accetta anche due paremtri:
+Il comando accetta anche due paremetri:
 
---publisher
---document
+`--publisher`
+`--document`
+
 così da poter limitare il rebuild ad un gruppo di progetti legati ad un determinato publisher o 
 lanciare la build di un unico dodumento.
 
