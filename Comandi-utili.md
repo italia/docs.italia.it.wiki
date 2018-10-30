@@ -20,7 +20,7 @@ Ad esempio per lanciare le build di tutti i documenti del publisher italia:
 python manage.py rebuild_projects --publisher=italia --settings=readthedocs.settings.managed 
 ```
 
-In questo modo vengono anche reindicizzati su Elastic Search i contenuti dei file.
+Il comando di rebuild lancia anche la reindicizzazione su Elastic Search dei contenuti dei file generati da sphinx.
 
 ## Validazione file metadati
 
