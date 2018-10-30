@@ -7,6 +7,17 @@ E' possibile fare un build di tutte le versioni dei progetti RTD con un comando 
 ```
 python manage.py rebuild_projects --settings=readthedocs.settings.managed
 ```
+Il comando accetta anche due paremtri:
+
+--publisher
+--document
+così da poter limitare il rebuild ad un gruppo di progetti legati ad un determinato publisher o 
+lanciare la build di un unico dodumento.
+
+Ad esempio per lanciare le build di tutti i documenti del publisher italia:
+```
+python manage.py rebuild_projects --publisher=italia --settings=readthedocs.settings.managed 
+```
 
 In questo modo vengono anche reindicizzati su Elastic Search i contenuti dei file.
 
