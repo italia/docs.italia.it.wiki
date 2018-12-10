@@ -32,7 +32,16 @@ python manage.py check_yml --yml <pathdelfile.yml> -- type {document,project,pub
 
 Se il path del file è una url http il file viene scaricato automaticamente.
 
-## Rifare gli indici da zero
+# Gestione indici ElasticSearch
+
+Nel caso sia necessario reinizializzare gli indici ElasticSearch per le build già esistenti sono disponibili tre comandi da lanciare in sequenza.
+
+Prima di tutto entrare nella macchina, ottenere i permessi di `root`, attivare `/home/docs/docs.italia.it/virtualenv`, e lanciare i seguenti comandi da `/home/docs/docs.italia.it`:
+
+* ``python manage.py clear_elasticsearch``: elimina completamente l'indice ES
+* ``python manage.py provision_elasticsearch``: ricrea lo schema dell'indice ES
+* ``python manage.py reindex_elasticsearch``: rigenera i contenuti dell'indice ES per uno o più progetti (o tutti, senza parametro). Questo comando lancia task celery, che pertanto possono impiegare del tempo ad aggiornare tutto l'indice per tutti i documenti
+
 
 Per ricostruire gli indici da zero bisogna eseguire i seguenti comandi:
 
