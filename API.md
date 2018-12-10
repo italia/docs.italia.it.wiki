@@ -1,8 +1,6 @@
-Oltre alle API di readthedocs Docs Italia espone una interfaccia REST per fare query sui documenti.
+Oltre alle API di readTheDocs, DocsItalia espone una interfaccia REST per fare query sui documenti.
 
-La Root della api è `/docsitalia/api/document/`. 
-
-Sono supportate le seguenti interfacce:
+La Root della API è `/docsitalia/api/document/` e sono supportate le seguenti interfacce:
 
 ## Lista dei documenti
 
