@@ -6,10 +6,13 @@ Di seguito sono riportate alcune tematiche di processo e informazioni tecniche c
 
 * [Creazione di nuove organizzazioni e publisher](Creazione-di-nuove-organizzazioni-e-publisher)
 
+## Documentazione
+
+* [API](API)
+
 ## Informazioni tecniche
 
-* [Setup Sviluppo](Setup-sviluppo)
-* [API pubblica Docs Italia](API-pubblica-Docs-Italia)
 * [Comandi utili](Comandi-utili)
+* [Creazione di nuove organizzazioni e publisher](Creazione-di-nuove-organizzazioni-e-publisher)
 * [Configurazione integrazione GitHub](Configurazione-integrazione-GitHub)
 * [Localizzazione](Localizzazione)
