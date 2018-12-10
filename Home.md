@@ -15,4 +15,5 @@ Di seguito sono riportate alcune tematiche di processo e informazioni tecniche c
 * [Comandi utili](Comandi-utili)
 * [Creazione di nuove organizzazioni e publisher](Creazione-di-nuove-organizzazioni-e-publisher)
 * [Configurazione integrazione GitHub](Configurazione-integrazione-GitHub)
+* [Come fare in caso di problemi](Come-fare-in-caso-di-problemi)
 * [Localizzazione](Localizzazione)
