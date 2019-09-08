@@ -10,5 +10,5 @@ Dall'admin di Django bisogna creare una nuova `Social Applications` dentro l'app
 - Sites, abilitarlo per il `Site` configurato per l'instanza Django (`settings.SITE_ID`)
 - Verificare che:
 
- - il dominio del site django, quello con cui si accede per il login e quello indicato come callback URL siano identici (anche con lo stesso protocollo)
- - il setting `ACCOUNT_DEFAULT_HTTP_PROTOCOL` corrisponda al protocollo (http o https) effettivamente usato nella propria istanza
+   - il dominio del site django, quello con cui si accede per il login e quello indicato come callback URL siano identici (anche con lo stesso protocollo)
+   - il setting `ACCOUNT_DEFAULT_HTTP_PROTOCOL` corrisponda al protocollo (http o https) effettivamente usato nella propria istanza
