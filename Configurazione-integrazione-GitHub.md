@@ -7,8 +7,9 @@ Dall'admin di Django bisogna creare una nuova `Social Applications` dentro l'app
 - nome come si preferisce
 - Client id, il `Client ID` restituito da Github alla creazione dell'app
 - Secret key, il `Client Secret` restituito da Github alla creazione dell'app
-- Sites, abilitarlo per il `Site` configurato per l'instanza Django (`settings.SITE_ID`)
+- Sites, abilitarlo per il `Site` configurato per l'instanza Django (`settings.SITE_ID`). Il `Site` dev'essere obbligatoriamente il #1 (per uniformità rispetto a produzione)
 - Verificare che:
 
    - il dominio del site django, quello con cui si accede per il login e quello indicato come callback URL siano identici (anche con lo stesso protocollo)
-   - il setting `ACCOUNT_DEFAULT_HTTP_PROTOCOL` corrisponda al protocollo (http o https) effettivamente usato nella propria istanza
+   - il setting `ACCOUNT_DEFAULT_HTTP_PROTOCOL` corrisponda al protocollo (http o https) effettivamente usato nella propria istanza (default: http)
+   - esista 1 e 1 sola applicazione github per il `Site` #1
