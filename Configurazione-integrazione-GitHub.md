@@ -12,4 +12,4 @@ Dall'admin di Django bisogna creare una nuova `Social Applications` dentro l'app
 
    - il dominio del site django, quello con cui si accede per il login e quello indicato come callback URL siano identici (anche con lo stesso protocollo)
    - il setting `ACCOUNT_DEFAULT_HTTP_PROTOCOL` corrisponda al protocollo (http o https) effettivamente usato nella propria istanza (default: http)
-   - esista 1 e 1 sola applicazione github per il `Site` #1
+   - esista 1 e 1 sola applicazione github per il `Site` #1; nel caso si cancelli un'applicazione social, cancellerà anche tutti i token associati, confermare pure la cancellazione.
