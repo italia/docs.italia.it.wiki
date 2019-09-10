@@ -23,16 +23,10 @@ Setup dell'ambiente di sviluppo
 * `docker-compose stop` (in un altro terminale se quello corrente dovesse
   essere impegnato dai log di `docker-compose`)
 * `bash docker/db_restore.sh /path/to/dump.sql`
-
-   password: `docs`
-
 * `docker-compose up`
-
 * Verificare che il login su: http://local.docs.italia.it/admin/ (credenziali:
   devadmin/pippo) funzioni correttamente
-
 * Seguire le indicazioni riportate all'URL https://github.com/italia/docs.italia.it/wiki/Configurazione-integrazione-GitHub per eseguire l'integrazione con GitHub. Il dominio di riferimento è `local.docs.italia.it`.
-
 * Dall'admin Django modificare quanto segue:
 
   - model `Sites`: rinominare `example.com` in `local.docs.italia.it`
@@ -44,8 +38,8 @@ Setup dell'ambiente di sviluppo
 * Collegarsi a http://local.docs.italia.it/ e verificare che il login tramite GitHub
   funzioni correttamente (se necessario fare logout dall'utente `devadmin`)
   Attenzione: il link di verifica indirizzo email appare in console (non viene eseguito alcun invio reale).
-
 * Collegarsi a http://local.docs.italia.it/dashboard/ e verificare che l'import dei repository funzioni correttamente:
+
   - tasto `Import a Project`
   - tasto refresh
 
