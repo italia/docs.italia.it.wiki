@@ -1,5 +1,3 @@
-# Setup dell'ambiente di sviluppo locale
-
 1. Creare il file `.secrets` inserendo le seguenti variabili d'ambiente valorizzate con le credenziali di produzione:
 
     ```ini
