@@ -53,4 +53,4 @@ Setup dell'ambiente di sviluppo
   - `docker-compose exec -T web /virtualenv/bin/python manage.py provision_elasticsearch`
   - `docker-compose exec -T web /virtualenv/bin/python manage.py reindex_elasticsearch`
 
-* Verificare che la funzionalità di ricerca non generi errori: http://local.docs.italia.it/search/?q=test
+* Verificare che la funzionalità di ricerca non generi errori: http://local.docs.italia.it/search/?q=documento
