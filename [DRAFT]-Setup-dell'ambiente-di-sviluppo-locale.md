@@ -14,14 +14,13 @@
 
 3. Effettuare il setup di Docker
 
-    **NOTA**: *Docker avrà necessità di poter allocare memoria sufficiente per far girare tutti i container. Qualora in qualche fase della procedura uno o più container terminasse improvvisamente con status code `137`, è possibile che la quantità di RAM utilizzabile da docker sia troppo limitata, e sia pertanto necessario configurare la propria installazione per consentire un uso maggiore di memoria.*
+    **WARNING**: *Docker avrà necessità di poter allocare memoria sufficiente per far girare tutti i container. Qualora in qualche fase della procedura uno o più container terminasse improvvisamente con status code `137`, è possibile che la quantità di RAM utilizzabile da docker sia troppo limitata, e sia pertanto necessario configurare la propria installazione per consentire un uso maggiore di memoria.*
+
+    **NOTE**: *Richiedere al team un file `dump.sql` da posizionare in un path da utilizzare poi nel seguente comando*
 
     ```bash
     docker-compose build
-    docker-compose up
-    # Eseguire il seguente comando in un altro terminale
-    docker-compose stop
-    bash docker/db_restore.sh /path/to/dump.sql
+    ./docker/db_restore.sh /path/to/dump.sql
     docker-compose up
     ```
 
@@ -40,20 +39,19 @@
 
 7. Visitare la URL a http://local.docs.italia.it/ , se necessario fare logout dall'utente `devadmin` e verificare che il login tramite GitHub
 
-    **NOTA**: *il link di verifica indirizzo email appare tra i log in console (non viene eseguito alcun invio reale).*
+    **NOTE**: *il link di verifica indirizzo email appare tra i log in console (non viene eseguito alcun invio reale).*
 
 8. Configurazione Elasticsearch:
 
     ```bash
     docker-compose exec -T web /virtualenv/bin/python manage.py provision_elasticsearch
-    docker-compose exec -T web /virtualenv/bin/python manage.py reindex_elasticsearch
     ```
 
 9. Collegarsi alla URL http://local.docs.italia.it/dashboard/ e verificare che l'import dei repository funzioni correttamente seguendo i seguenti passaggi:
 
     1. Premere il button **Import a Project**
     2. Premere il button **🔄**
-    3. Premere il button **+** di fianco a `comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc`
+    3. Premere il button **+** di fianco al repository da importare
     4. Premere il button **Build version**
     5. Verificare che la build termini correttamente
 
