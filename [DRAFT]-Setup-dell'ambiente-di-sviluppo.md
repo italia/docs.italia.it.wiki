@@ -1,66 +1,65 @@
-Setup dell'ambiente di sviluppo
-===============================
+# Setup dell'ambiente di sviluppo locale
 
-* Modificare il file `.env` aggiungendo le seguenti variabili d'ambiente
-  valorizzate con le credenziali di produzione:
+1. Creare il file `.secrets` inserendo le seguenti variabili d'ambiente valorizzate con le credenziali di produzione:
 
-  - SLUMBER_PASSWORD
-  - GITHUB_API_SECRET
+    ```ini
+    GITHUB_API_SECRET=
+    SLUMBER_PASSWORD=
+    ```
 
-  TBD: come condividere i secrets
+2. Modificare il file `/etc/hosts` di sistema aggiungendo:
 
-* Modificare il file `/etc/hosts` aggiungendo:
+    ```h
+    127.0.0.1   local.docs.italia.it
+    ::1         local.docs.italia.it
+    ```
 
-  ```
-  127.0.0.1 local.docs.italia.it
-  ::1 local.docs.italia.it
-  ```
+3. Effettuare il setup di Docker
 
-* Docker avrà necessità di poter allocare memoria sufficiente per far girare tutti i container. Qualora in qualche fase della procedura uno o più container terminasse improvvisamente con status code `137`, è possibile che la quantità di RAM utilizzabile da docker sia troppo limitata, e sia pertanto necessario configurare la propria installazione per consentire un uso maggiore di memoria.
+    **NOTA**: *Docker avrà necessità di poter allocare memoria sufficiente per far girare tutti i container. Qualora in qualche fase della procedura uno o più container terminasse improvvisamente con status code `137`, è possibile che la quantità di RAM utilizzabile da docker sia troppo limitata, e sia pertanto necessario configurare la propria installazione per consentire un uso maggiore di memoria.*
 
-* `docker-compose build`
+    ```bash
+    docker-compose build
+    docker-compose up
+    # Eseguire il seguente comando in un altro terminale
+    docker-compose stop
+    bash docker/db_restore.sh /path/to/dump.sql
+    docker-compose up
+    ```
 
-* `docker-compose up`
+4. Verificare il login nella URL http://local.docs.italia.it/admin/ usando *devadmin* come username *pippo* come password.
 
-* `docker-compose stop` (in un altro terminale se quello corrente dovesse
-  essere impegnato dai log di `docker-compose`)
+5. Usando come dominio di riferimento `local.docs.italia.it` seguire i passaggi della guida nella URL https://github.com/italia/docs.italia.it/wiki/Configurazione-integrazione-GitHub per eseguire l'integrazione con GitHub.
 
-* `bash docker/db_restore.sh /path/to/dump.sql`
+6. Dall'admin Django modificare quanto segue:
 
-* `docker-compose up`
+    1. Nella app `Sites` e model `Sites` e istanza `example.com`:
+        1. sostituire `example.com` in `local.docs.italia.it`
+        2. cancellare eventuali altre istanze che non siano `local.docs.italia.it`
+    2. Nella app `Social Accounts`, model `Social applications` e istanza `staging`:
+        1. impostare client id come rilasciato da GitHub al punto 5
+        2. impostare client secret come rilasciato da GitHub al punto 5
 
-* Verificare che il login su: http://local.docs.italia.it/admin/ (credenziali:
-  devadmin/pippo) funzioni correttamente
+7. Visitare la URL a http://local.docs.italia.it/ , se necessario fare logout dall'utente `devadmin` e verificare che il login tramite GitHub
 
-* Seguire le indicazioni riportate all'URL https://github.com/italia/docs.italia.it/wiki/Configurazione-integrazione-GitHub per eseguire l'integrazione con GitHub. Il dominio di riferimento è `local.docs.italia.it`.
+    **NOTA**: *il link di verifica indirizzo email appare tra i log in console (non viene eseguito alcun invio reale).*
 
-* Dall'admin Django modificare quanto segue:
+8. Configurazione Elasticsearch:
 
-  - model `Sites`: rinominare `example.com` in `local.docs.italia.it`
-  - model `Social applications`, istanza `staging`:
-    - impostare client id come rilasciato da GitHub
-    - impostare client secret come rilasciato da GitHub
-    - lasciare solamente `local.docs.italia.it` nei sites collegati
+    ```bash
+    docker-compose exec -T es bin/elasticsearch-plugin install analysis-icu
+    docker-compose stop es
+    docker-compose start es
+    docker-compose exec -T web /virtualenv/bin/python manage.py provision_elasticsearch
+    docker-compose exec -T web /virtualenv/bin/python manage.py reindex_elasticsearch
+    ```
 
-* Collegarsi a http://local.docs.italia.it/ e verificare che il login tramite GitHub
-  funzioni correttamente (se necessario fare logout dall'utente `devadmin`)
-  Attenzione: il link di verifica indirizzo email appare in console (non viene eseguito alcun invio reale).
+9. Collegarsi alla URL http://local.docs.italia.it/dashboard/ e verificare che l'import dei repository funzioni correttamente seguendo i seguenti passaggi:
 
-* Configurazione Elasticsearch:
+    1. Premere il button `Import a Project`
+    2. Premere il button refresh
+    3. Premere il button `+` di fianco a `comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc`
+    4. Premere il button `Build version`
+    5. Verificare che la build termini correttamente
 
-  - `docker-compose exec -T es bin/elasticsearch-plugin install analysis-icu`
-  - `docker-compose stop es`
-  - `docker-compose start es`
-  - `docker-compose exec -T web /virtualenv/bin/python manage.py provision_elasticsearch`
-  - `docker-compose exec -T web /virtualenv/bin/python manage.py reindex_elasticsearch`
-
-* Collegarsi a http://local.docs.italia.it/dashboard/ e verificare che l'import dei repository funzioni correttamente:
-
-  - tasto `Import a Project`
-  - tasto refresh
-  - tasto `+` su `comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc`
-  - tasto `Build version`
-
-  Verificare che la build termini correttamente.
-
-* Verificare che la funzionalità di ricerca non generi errori: http://local.docs.italia.it/search/?q=documento
+10. Verificare che la funzionalità di ricerca funzione visitando ad esempio questa URL http://local.docs.italia.it/search/?q=documento
