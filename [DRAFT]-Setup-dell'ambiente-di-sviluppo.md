@@ -16,6 +16,8 @@ Setup dell'ambiente di sviluppo
   ::1 local.docs.italia.it
   ```
 
+* Docker avrà necessità di poter allocare memoria sufficiente per far girare tutti i container. Qualora in qualche fase della procedura uno o più container terminasse improvvisamente con status code `137`, è possibile che la quantità di RAM utilizzabile da docker sia troppo limitata.
+
 * `docker-compose build`
 * `docker-compose up`
 * `docker-compose stop` (in un altro terminale se quello corrente dovesse
