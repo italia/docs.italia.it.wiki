@@ -45,9 +45,6 @@
 8. Configurazione Elasticsearch:
 
     ```bash
-    docker-compose exec -T es bin/elasticsearch-plugin install analysis-icu
-    docker-compose stop es
-    docker-compose start es
     docker-compose exec -T web /virtualenv/bin/python manage.py provision_elasticsearch
     docker-compose exec -T web /virtualenv/bin/python manage.py reindex_elasticsearch
     ```
