@@ -45,6 +45,8 @@ Setup dell'ambiente di sviluppo
   - tasto `+` su `comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc`
   - tasto `Build version`
 
+Verificare che la build termini correttamente.
+
 * Configurazione Elasticsearch:
 
   - `docker-compose exec -T es bin/elasticsearch-plugin install analysis-icu`
