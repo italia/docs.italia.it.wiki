@@ -42,6 +42,8 @@ Setup dell'ambiente di sviluppo
 
   - tasto `Import a Project`
   - tasto refresh
+  - tasto `+` su `comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc`
+  - tasto `build`
 
 * Configurazione Elasticsearch:
 
