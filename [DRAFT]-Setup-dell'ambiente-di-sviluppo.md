@@ -4,9 +4,7 @@ Setup dell'ambiente di sviluppo
 * Modificare il file `.env` aggiungendo le seguenti variabili d'ambiente
   valorizzate con le credenziali di produzione:
 
-  - SLUMBER_USERNAME
   - SLUMBER_PASSWORD
-  - GITHUB_APP_ID
   - GITHUB_API_SECRET
 
   TBD: come condividere i secrets
