@@ -54,10 +54,10 @@
 
 9. Collegarsi alla URL http://local.docs.italia.it/dashboard/ e verificare che l'import dei repository funzioni correttamente seguendo i seguenti passaggi:
 
-    1. Premere il button `Import a Project`
-    2. Premere il button refresh
-    3. Premere il button `+` di fianco a `comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc`
-    4. Premere il button `Build version`
+    1. Premere il button **Import a Project**
+    2. Premere il button **🔄**
+    3. Premere il button **+** di fianco a `comune-di-tre-civette-sul-como/api-anagrafe-tre-civette-doc`
+    4. Premere il button **Build version**
     5. Verificare che la build termini correttamente
 
 10. Verificare che la funzionalità di ricerca funzione visitando ad esempio questa URL http://local.docs.italia.it/search/?q=documento
