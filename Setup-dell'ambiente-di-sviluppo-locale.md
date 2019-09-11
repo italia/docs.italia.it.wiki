@@ -41,13 +41,7 @@
 
     **NOTE**: *il link di verifica indirizzo email appare tra i log in console (non viene eseguito alcun invio reale).*
 
-8. Configurazione Elasticsearch:
-
-    ```bash
-    docker-compose exec -T web /virtualenv/bin/python manage.py provision_elasticsearch
-    ```
-
-9. Collegarsi alla URL http://local.docs.italia.it/dashboard/ e verificare che l'import dei repository funzioni correttamente seguendo i seguenti passaggi:
+8. Collegarsi alla URL http://local.docs.italia.it/dashboard/ e verificare che l'import dei repository funzioni correttamente seguendo i seguenti passaggi:
 
     1. Premere il button **Import a Project**
     2. Premere il button **🔄**
@@ -55,4 +49,4 @@
     4. Premere il button **Build version**
     5. Verificare che la build termini correttamente
 
-10. Verificare che la funzionalità di ricerca funzione visitando ad esempio questa URL http://local.docs.italia.it/search/?q=documento
+9. Verificare che la funzionalità di ricerca funzione visitando ad esempio questa URL http://local.docs.italia.it/search/?q=documento
