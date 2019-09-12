@@ -51,7 +51,7 @@
     1. Premere il button **Import a Project**
     2. Premere il button **🔄**
     3. Premere il button **+** di fianco al repository da importare
-    4. Premere il button **Build version**
+    4. Premere il button **Builds**
     5. Verificare che la build termini correttamente
 
 9. Verificare che la funzionalità di ricerca funzione visitando ad esempio questa URL http://local.docs.italia.it/search/?q=documento
