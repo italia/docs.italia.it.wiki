@@ -28,9 +28,12 @@
 
 5. Usando come dominio di riferimento `local.docs.italia.it` seguire i passaggi della guida nella URL https://github.com/italia/docs.italia.it/wiki/Configurazione-integrazione-GitHub per eseguire l'integrazione con GitHub.
 
-6. Dall'admin Django nella app `Social Accounts`, model `Social applications` e istanza `local`:
-    1. inserire in "Client id" inserire il "Client ID" generato su GitHub nel punto 5
-    2. inserire in "Secret key" inserire il "Client Secret" generato su GitHub nel punto 5
+6. Dall'admin Django nella app `Social Accounts`, model `Social applications` aggiungere una nuova istanza:
+    1. selezionare "Github" in "Provider"
+    2. inserire "local" come "Name"
+    3. inserire in "Client id" inserire il "Client ID" generato su GitHub nel punto 5
+    4. inserire in "Secret key" inserire il "Client Secret" generato su GitHub nel punto 5
+    5. selezionare "local.docs.italia.it" come "Sites"
 
 7. Visitare la URL a http://local.docs.italia.it/ , se necessario fare logout dall'utente `devadmin` e verificare che il login tramite GitHub
 
