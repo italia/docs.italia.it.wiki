@@ -1,3 +1,10 @@
+0. Recuperare il codice da git con il modulo common
+
+    ```bash
+    git clone git@github.com:italia/docs.italia.it.git
+    git submodule update --init --recursive
+    ```
+
 1. Creare il file `.secrets` inserendo le seguenti variabili d'ambiente valorizzate con le credenziali di produzione (da richiedere al team):
 
     ```ini
