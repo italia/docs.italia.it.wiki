@@ -1,4 +1,4 @@
-1. Creare il file `.secrets` inserendo le seguenti variabili d'ambiente valorizzate con le credenziali di produzione:
+1. Creare il file `.secrets` inserendo le seguenti variabili d'ambiente valorizzate con le credenziali di produzione (da richiedere al team):
 
     ```ini
     GITHUB_API_SECRET=
