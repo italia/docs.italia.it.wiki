@@ -16,7 +16,7 @@
 
     **WARNING**: *Docker avrà necessità di poter allocare memoria sufficiente per far girare tutti i container. Qualora in qualche fase della procedura uno o più container terminasse improvvisamente con status code `137`, è possibile che la quantità di RAM utilizzabile da docker sia troppo limitata, e sia pertanto necessario configurare la propria installazione per consentire un uso maggiore di memoria.*
 
-    **NOTE**: *Richiedere al team un file `dump.sql` da posizionare in un path da utilizzare poi nel seguente comando*
+    **NOTE**: *Richiedere al team un file `dump.sql[.bz2|.gz]` da posizionare in un path da utilizzare poi nel seguente comando*
 
     ```bash
     docker-compose build
@@ -28,14 +28,9 @@
 
 5. Usando come dominio di riferimento `local.docs.italia.it` seguire i passaggi della guida nella URL https://github.com/italia/docs.italia.it/wiki/Configurazione-integrazione-GitHub per eseguire l'integrazione con GitHub.
 
-6. Dall'admin Django modificare quanto segue:
-
-    1. Nella app `Sites` e model `Sites` e istanza `example.com`:
-        1. sostituire `example.com` in `local.docs.italia.it`
-        2. cancellare eventuali altre istanze che non siano `local.docs.italia.it`
-    2. Nella app `Social Accounts`, model `Social applications` e istanza `staging`:
-        1. impostare client id come rilasciato da GitHub al punto 5
-        2. impostare client secret come rilasciato da GitHub al punto 5
+6. Dall'admin Django nella app `Social Accounts`, model `Social applications` e istanza `local`:
+    1. inserire in "Client id" inserire il "Client ID" generato su GitHub nel punto 5
+    2. inserire in "Secret key" inserire il "Client Secret" generato su GitHub nel punto 5
 
 7. Visitare la URL a http://local.docs.italia.it/ , se necessario fare logout dall'utente `devadmin` e verificare che il login tramite GitHub
 
