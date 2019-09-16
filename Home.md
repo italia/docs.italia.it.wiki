@@ -65,3 +65,9 @@ https://drive.google.com/drive/u/1/folders/1E2teK5ngnVOqjoAyAkj6OWFwxfoKHgRB
 * [Configurazione integrazione GitHub](Configurazione-integrazione-GitHub)
 * [Come fare in caso di problemi](Come-fare-in-caso-di-problemi)
 * [Localizzazione](Localizzazione)
+
+# Getting started
+
+Per iniziare a sviluppare in locale, fare riferimento alla seguente pagina:
+
+* [Setup-dell'ambiente-di-sviluppo-locale](Setup-dell'ambiente-di-sviluppo-locale)
