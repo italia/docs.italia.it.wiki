@@ -2,10 +2,11 @@
 
     ```bash
     git clone git@github.com:italia/docs.italia.it.git
+    cd docs.italia.it
     git submodule update --init --recursive
     ```
 
-1. Creare il file `.secrets` inserendo le seguenti variabili d'ambiente valorizzate con le credenziali di produzione (da richiedere al team):
+1. Creare il file `.secrets` inserendo le seguenti variabili d'ambiente valorizzate con le credenziali di produzione, da richiedere agli amministratori di Docs Italia*:
 
     ```ini
     GITHUB_API_SECRET=
@@ -19,11 +20,9 @@
     ::1         local.docs.italia.it
     ```
 
-3. Effettuare il setup di Docker
+3. Effettuare il setup di Docker e aggiungere il db da un dump in formato `dump.sql[.bz2|.gz]`, da richiedere agli amministratori di Docs Italia*.
 
     **WARNING**: *Docker avrà necessità di poter allocare memoria sufficiente per far girare tutti i container. Qualora in qualche fase della procedura uno o più container terminasse improvvisamente con status code `137`, è possibile che la quantità di RAM utilizzabile da docker sia troppo limitata, e sia pertanto necessario configurare la propria installazione per consentire un uso maggiore di memoria.*
-
-    **NOTE**: *Richiedere al team un file `dump.sql[.bz2|.gz]` da posizionare in un path da utilizzare poi nel seguente comando*
 
     ```bash
     docker-compose build
@@ -55,3 +54,5 @@
     5. Verificare che la build termini correttamente
 
 9. Verificare che la funzionalità di ricerca funzione visitando ad esempio questa URL http://local.docs.italia.it/search/?q=documento
+
+_* per contattarci, puoi scriverci sul canale `#docs-italia-software` dello [Slack di Developers Italia](https://slack.developers.italia.it/) o aprire una issue su questo repo._
