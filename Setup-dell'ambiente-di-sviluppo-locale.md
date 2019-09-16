@@ -32,7 +32,12 @@
 
 4. Verificare il login nella URL http://local.docs.italia.it/admin/ usando *devadmin* come username *pippo* come password.
 
-5. Usando come dominio di riferimento `local.docs.italia.it` seguire i passaggi della guida nella URL https://github.com/italia/docs.italia.it/wiki/Configurazione-integrazione-GitHub per eseguire l'integrazione con GitHub.
+5. Per far funzionare l'integrazione con GitHub bisogna creare una applicazione OAuth a questo indirizzo: https://github.com/settings/applications/new e utilizzare i seguenti parametri:
+
+    - inserire ciò che si preferisce in "Application name"
+    - inserire "http://local.docs.italia.it" in "Homepage URL"
+    - inserire una descrizione per la vostra applicazione OAuth, che faccia riferimento al vostro ambiente locale di Docs Italia
+    - inserire "http://local.docs.italia.it/accounts/github/login/callback/" in "Authorization callback URL"
 
 6. Dall'admin Django nella app `Social Accounts`, model `Social applications` aggiungere una nuova istanza:
     1. selezionare "Github" in "Provider"
@@ -40,6 +45,12 @@
     3. inserire in "Client id" inserire il "Client ID" generato su GitHub nel punto 5
     4. inserire in "Secret key" inserire il "Client Secret" generato su GitHub nel punto 5
     5. selezionare "local.docs.italia.it" come "Sites"
+
+In caso di problemi, verificare che:
+
+    - il dominio del site Django, quello con cui si accede per il login e quello indicato come callback URL siano identici (anche con lo stesso protocollo)
+    - il setting ACCOUNT_DEFAULT_HTTP_PROTOCOL corrisponda al protocollo (http o https) effettivamente usato nella propria istanza (default: http)
+    - esista una ed una sola applicazione GitHub per il Site #1; nel caso si cancelli un'applicazione social, cancellerà anche tutti i token associati, confermare la cancellazione.
 
 7. Visitare la URL a http://local.docs.italia.it/ , se necessario fare logout dall'utente `devadmin` e verificare che il login tramite GitHub
 
