@@ -46,7 +46,7 @@
     4. inserire in "Secret key" inserire il "Client Secret" generato su GitHub nel punto 5
     5. selezionare "local.docs.italia.it" come "Sites"
 
-In caso di problemi, verificare che:
+    In caso di problemi, verificare che:
 
     - il dominio del site Django, quello con cui si accede per il login e quello indicato come callback URL siano identici (anche con lo stesso protocollo)
     - il setting ACCOUNT_DEFAULT_HTTP_PROTOCOL corrisponda al protocollo (http o https) effettivamente usato nella propria istanza (default: http)
