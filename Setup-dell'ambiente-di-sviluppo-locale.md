@@ -24,6 +24,8 @@
 
     **WARNING**: *Docker avrà necessità di poter allocare memoria sufficiente per far girare tutti i container. Qualora in qualche fase della procedura uno o più container terminasse improvvisamente con status code `137`, è possibile che la quantità di RAM utilizzabile da docker sia troppo limitata, e sia pertanto necessario configurare la propria installazione per consentire un uso maggiore di memoria.*
 
+    **WARNING**: *Gli step successivi sono stati testati con docker in versione `19.03.2` e docker-compose in versione `1.24.1`.*
+
     ```bash
     docker-compose build
     ./docker/db_restore.sh /path/to/dump.sql
