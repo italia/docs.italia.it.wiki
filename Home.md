@@ -39,6 +39,16 @@ https://docs.google.com/spreadsheets/d/1o6PUd4ba8sjhiv2xid98NVkEt5va1JF9lkNwUuHh
 * Deploy Scripts: https://github.com/italia/docs-italia-deploy-scripts
 * Tema: https://github.com/italia/docs-italia-theme (branch `bootstrap-italia`)
 * Starter Kit: https://github.com/italia/docs-italia-starter-kit
+* Guida a Docs Italia: https://github.com/italia/docs-italia-guide
+* Convertitore: https://github.com/italia/docs-italia-convertitore-web
+  * Convertitore - comandi: https://github.com/italia/docs-italia-comandi-conversione
+  * Convertitore - template: https://github.com/italia/docs-italia-template-conversione
+  * Convertitore - filtri Pandoc: https://github.com/italia/docs-italia-pandoc-filters
+  * Convertitore - test: https://github.com/italia/docs-italia-test-conversione
+  * Convertitore - Pandoc: https://github.com/italia/pandoc
+  * Convertitore - Pandoc Types: https://github.com/italia/pandoc-types
+  * Convertitore - Pandoc font to style: https://github.com/italia/pandoc-font-to-style
+
 
 ### Ambienti di sviluppo
 
