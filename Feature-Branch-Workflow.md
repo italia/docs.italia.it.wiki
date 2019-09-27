@@ -1,6 +1,6 @@
 # Come iniziare
 
-Quando si inizia la lavorazione di una nuova issue, è necessario creare un branch dal branch di default (attualmente `italia-2.3.13`), rispettando la seguente nomenclatura:
+Quando si inizia la lavorazione di una nuova issue, è necessario creare un branch dal branch di default (attualmente `dev`), rispettando la seguente nomenclatura:
 
 `git checkout -b issue/000-descrizione-issue`
 
