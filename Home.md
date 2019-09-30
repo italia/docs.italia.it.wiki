@@ -21,6 +21,7 @@ Di seguito sono riportate alcune informazioni di carattere generale sul progetto
 * [Design non definitivo](https://projects.invisionapp.com/share/BSCQ82BKD#/screens
 )!
 * [Primi layout semi-definitivi della parte di ricerca](https://projects.invisionapp.com/share/P2MHADSNSKR)
+* [Riepilogo del funzionamento della ricerca e delle pagine di presentazione di Documenti, Progetti e Amministrazioni](https://docs.google.com/presentation/d/1_oV7oU9cE6t013iUg6PdMbQeQ214hTTd2wJMiCLb4-4/edit?usp=sharing)
 * Mock temporaneo per upload convertitore web: https://francescozaia.github.io/docs-upload-page/index.html (repo [qui](https://github.com/francescozaia/docs-upload-page))
 
 ## Specifiche tecniche
