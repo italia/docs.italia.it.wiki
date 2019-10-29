@@ -14,5 +14,14 @@ Per eseguire i test è sufficiente lanciare:
 
 È possibile fornire opzioni sia a tox che a pytest tramite due variabili d'ambiente da definire prima di eseguire `docker-compose`:
 
-* `TOX_ARGS="..."`: le opzioni fornite in questa variabili sono passate senza modifiche a tox. Ad esempio `TOX_ARGS="-r" docker-compose -f docker-compose-tox.yml run -rm py36` forza la creazione ex-novo dell'environment tox.
-* `PYTEST_ARGS="..."` le opzioni fornite in questa variabili sono passate senza modifiche a pytest. Ad esempio `PYTEST_ARGS="-x docsitalia" docker-compose -f docker-compose-tox.yml run -rm py36` esegue solo i test che matchano la stringa `docsitalia`.
+* `TOX_ARGS="..."`: le opzioni fornite in questa variabili sono passate senza modifiche a tox. Ad esempio:
+
+   `TOX_ARGS="-r" docker-compose -f docker-compose-tox.yml run -rm py36`
+
+   forza la creazione ex-novo dell'environment tox.
+
+* `PYTEST_ARGS="..."` le opzioni fornite in questa variabili sono passate senza modifiche a pytest. Ad esempio:
+
+   `PYTEST_ARGS="-x docsitalia" docker-compose -f docker-compose-tox.yml run -rm py36`
+
+    esegue solo i test che matchano la stringa `docsitalia`.
