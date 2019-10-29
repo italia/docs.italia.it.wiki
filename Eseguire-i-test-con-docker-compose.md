@@ -9,6 +9,7 @@ Per eseguire i test è sufficiente lanciare:
 
 * `docker-compose -f docker-compose-tox.yml run --rm py36` per quelli inclusi nell'envronment `py36` di tox
 * `docker-compose -f docker-compose-tox.yml run --rm itresolver` per quelli inclusi nell'envronment `itresolver`
+* `docker-compose -f docker-compose-tox.yml up` per eseguire tutti i test in parallelo
 
 ### Opzioni
 
