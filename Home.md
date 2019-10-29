@@ -70,7 +70,7 @@ https://drive.google.com/drive/u/1/folders/1E2teK5ngnVOqjoAyAkj6OWFwxfoKHgRB
 Per iniziare a sviluppare in locale, fare riferimento alla seguente pagina:
 
 * [Setup dell'ambiente di sviluppo locale](Setup-dell'ambiente-di-sviluppo-locale)
-* [Eseguire i test con docker-compose](Docker-compose-Test)
+* [Eseguire i test con docker-compose](Eseguire-i-test-con-docker-compose)
 
 ## Informazioni tecniche
 
