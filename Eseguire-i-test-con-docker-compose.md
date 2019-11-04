@@ -7,9 +7,14 @@ Per uniformare l'ambiente di test è disponibile un docker-compose ad hoc che fo
 
 Per eseguire i test è sufficiente lanciare:
 
+* `docker-compose -f docker-compose-tox.yml build` per aggiornare le immagini
 * `docker-compose -f docker-compose-tox.yml run --rm py36` per quelli inclusi nell'envronment `py36` di tox
 * `docker-compose -f docker-compose-tox.yml run --rm itresolver` per quelli inclusi nell'envronment `itresolver`
 * `docker-compose -f docker-compose-tox.yml up` per eseguire tutti i test in parallelo
+
+### Cleanup
+
+In caso di problemi (ad es dipendenze mancanti) è possibile cancellare il volume usato da tox (`docker volume rm docsitaliait_tox`) e aggiornare le immagini (`docker-compose -f docker-compose-tox.yml build`)
 
 ### Opzioni
 
