@@ -80,3 +80,4 @@ Per iniziare a sviluppare in locale, fare riferimento alla seguente pagina:
 * [Configurazione integrazione GitHub](Configurazione-integrazione-GitHub)
 * [Come fare in caso di problemi](Come-fare-in-caso-di-problemi)
 * [Localizzazione](Localizzazione)
+* [Come classificare i "Documenti in evidenza"](Come-classificare-i-"Documenti-in-evidenza")
