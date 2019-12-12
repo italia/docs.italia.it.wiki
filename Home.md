@@ -53,9 +53,10 @@ https://docs.google.com/spreadsheets/d/1o6PUd4ba8sjhiv2xid98NVkEt5va1JF9lkNwUuHh
 
 ### Ambienti di sviluppo
 
-* ~Dev: http://dev.docs.italia.it/ (`ubuntu@docs.italia.it - 91.206.129.64`)~ (non più utilizzato)
-* Staging: https://docs-italia-staging.teamdigitale.it/ (`ubuntu@91.206.129.245`) [branch `italia-dev`]
-* Produzione: https://docs.italia.it/ (`docs-admin@51.144.232.45 (RTD), 51.144.238.111 (PSQL), 51.144.237.108 (ES)`) [branch `italia-2.3.13`]
+* ~Dev K8s: http://dev.docs.italia.it/~ (attualmente non funzionante correttamente)
+* Staging: https://old.dev.docs.italia.it/ (`52.142.230.205`) [branch `staging`]
+* Produzione: https://docs.italia.it/ (`52.142.230.206` (web), `52.142.230.207` (postgres), `52.142.230.216` (ES)
+) [branch `production`]
 
 ### Inventories
 
