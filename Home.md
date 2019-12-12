@@ -56,7 +56,7 @@ https://docs.google.com/spreadsheets/d/1o6PUd4ba8sjhiv2xid98NVkEt5va1JF9lkNwUuHh
 * ~Dev K8s: http://dev.docs.italia.it/~ (attualmente non funzionante correttamente)
 * Staging: https://old.dev.docs.italia.it/ (`52.142.230.205`) [branch `staging`]
 * Produzione: https://docs.italia.it/ (`52.142.230.206` (web), `52.142.230.207` (postgres), `52.142.230.216` (ES)
-) [branch `production`]
+ [branch `production`]
 
 ### Inventories
 
