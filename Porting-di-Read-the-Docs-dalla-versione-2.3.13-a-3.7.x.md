@@ -8,13 +8,19 @@ L'obiettivo è stato avere un aggiornamento con le seguenti caratteristiche:
 * limitazione del numero di modifiche effettuate direttamente sul codice upstream
 * miglioramento delle possibilità di aggiornamenti futuri
 
-Attività di allineamento:
-* [Verifica delle differenze fra la release _2.3.13_ e _3.7.5_ di Read the Docs](#verifica-delle-differenze-fra-la-release-2313-e-375-di-read-the-docs)
-* [Verifica delle differenze fra la release _2.3.13_ di Read the Docs e il branch _italia-2.3.13_ di Docs Italia](#verifica-delle-differenze-fra-la-release-2313-di-read-the-docs-e-il-branch-italia-2313-di-docs-italia)
-* [Verifica delle personalizzazioni implementate upstream o rese obsolete nella 3.7.5 di Read the Docs](#verifica-delle-personalizzazioni-implementate-upstream-o-rese-obsolete-nella-375-di-read-the-docs)
-* [Copia di _readthedocs.docsitalia_ e _readthedocs/templates/docsitalia_](copia-di-readthedocsdocsitalia-e-readthedocstemplatesdocsitalia)
-* [Test su Postgres](test-su-postgres)
-* [Funzionalità di ricerca](funzionalità-di-ricerca)
+## Attività di allineamento
+
+[Verifica delle differenze fra la release _2.3.13_ e _3.7.5_ di Read the Docs](#verifica-delle-differenze-fra-la-release-2313-e-375-di-read-the-docs)
+
+[Verifica delle differenze fra la release _2.3.13_ di Read the Docs e il branch _italia-2.3.13_ di Docs Italia](#verifica-delle-differenze-fra-la-release-2313-di-read-the-docs-e-il-branch-italia-2313-di-docs-italia)
+
+[Verifica delle personalizzazioni implementate upstream o rese obsolete nella 3.7.5 di Read the Docs](#verifica-delle-personalizzazioni-implementate-upstream-o-rese-obsolete-nella-375-di-read-the-docs)
+
+[Copia di _readthedocs.docsitalia_ e _readthedocs/templates/docsitalia_](#copia-di-readthedocsdocsitalia-e-readthedocstemplatesdocsitalia)
+
+[Test su Postgres](#test-su-postgres)
+
+[Funzionalità di ricerca](#funzionalità-di-ricerca)
 
 ## Verifica delle differenze fra la release _2.3.13_ e _3.7.5_ di Read the Docs
 
