@@ -9,8 +9,7 @@ L'obiettivo è stato avere un aggiornamento con le seguenti caratteristiche:
 * miglioramento delle possibilità di aggiornamenti futuri
 
 Attività di allineamento:
-
-* [Verifica delle differenze fra la release _2.3.13_ e _3.7.5_ di Read the Docs](#verifica-delle-differenze-fra-la-release-2.3.13-e-3.7.5-di-Read-the-Docs)
+* [Verifica delle differenze fra la release _2.3.13_ e _3.7.5_ di Read the Docs](#verifica-delle-differenze-fra-la-release-2313-e-375-di-read-the-docs)
 * Verifica delle differenze fra la release _2.3.13_ di Read the Docs e il branch _italia-2.3.13_ di Docs Italia
 * Verifica delle personalizzazioni implementate upstream o rese obsolete nella 3.7.5 di Read the Docs
 * Copia di _readthedocs.docsitalia_ e _readthedocs/templates/docsitalia_
