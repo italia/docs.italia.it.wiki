@@ -10,11 +10,11 @@ L'obiettivo è stato avere un aggiornamento con le seguenti caratteristiche:
 
 Attività di allineamento:
 * [Verifica delle differenze fra la release _2.3.13_ e _3.7.5_ di Read the Docs](#verifica-delle-differenze-fra-la-release-2313-e-375-di-read-the-docs)
-* Verifica delle differenze fra la release _2.3.13_ di Read the Docs e il branch _italia-2.3.13_ di Docs Italia
-* Verifica delle personalizzazioni implementate upstream o rese obsolete nella 3.7.5 di Read the Docs
-* Copia di _readthedocs.docsitalia_ e _readthedocs/templates/docsitalia_
-* Test su Postgres
-* Funzionalità di ricerca
+* [Verifica delle differenze fra la release _2.3.13_ di Read the Docs e il branch _italia-2.3.13_ di Docs Italia](#verifica-delle-differenze-fra-la-release-2313-di-read-the-docs-e-il-branch-italia-2313-di-docs-italia)
+* [Verifica delle personalizzazioni implementate upstream o rese obsolete nella 3.7.5 di Read the Docs](#verifica-delle-personalizzazioni-implementate-upstream-o-rese-obsolete-nella-375-di-read-the-docs)
+* [Copia di _readthedocs.docsitalia_ e _readthedocs/templates/docsitalia_](copia-di-readthedocsdocsitalia-e-readthedocstemplatesdocsitalia)
+* [Test su Postgres](test-su-postgres)
+* [Funzionalità di ricerca](funzionalità-di-ricerca)
 
 ## Verifica delle differenze fra la release _2.3.13_ e _3.7.5_ di Read the Docs
 
@@ -25,7 +25,7 @@ L'analisi ha evidenziato:
 * Lo spostamento (senza particolari modifiche) di `readthedocs.restapi` a `readthedocs.api.v2`. Questo comporta solo un aggiornamento degli import dove necessario;
 * La riscrittura completa delle funzionalità di ricerca.
 
-## Verifica delle differenze fra la release _2.3.13_ di Read the Docs e il branch _italia-2.3.13_ (fork di RTD _2.3.13_) di Docs Italia
+## Verifica delle differenze fra la release _2.3.13_ di Read the Docs e il branch _italia-2.3.13_ di Docs Italia
 
 È stata fatta un'analisi delle diff  tra il commit `076539117` (release _2.3.13_ di Read the Docs) e `HEAD` (al momento posizionata al commit `8b78f269e`) del branch `italia-2.3.13` di Docs Italia (fork di RTD alla versione _2.3.13_ con le nostre personalizzazioni). Per visualizzare il diff: `git diff 076539117..8b78f269e`
 
