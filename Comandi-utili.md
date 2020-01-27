@@ -36,20 +36,19 @@ Se il path del file è una url http il file viene scaricato automaticamente.
 
 Nel caso sia necessario reinizializzare gli indici ElasticSearch per le build già esistenti sono disponibili tre comandi da lanciare in sequenza.
 
-Prima di tutto entrare nella macchina, ottenere i permessi di `root`, attivare `/home/docs/docs.italia.it/virtualenv`, e lanciare i seguenti comandi da `/home/docs/docs.italia.it`:
+Prima di tutto entrare nella macchina, ottenere i permessi di utente `docs`, attivare `/home/docs/docs.italia.it/virtualenv`, e lanciare i comandi di django-elasticsearch-dsl da `/home/docs/docs.italia.it`:
 
-* ``python manage.py clear_elasticsearch``: elimina completamente l'indice ES
-* ``python manage.py provision_elasticsearch``: ricrea lo schema dell'indice ES
-* ``python manage.py reindex_elasticsearch``: rigenera i contenuti dell'indice ES per uno o più progetti (o tutti, senza parametro). Questo comando lancia task celery, che pertanto possono impiegare del tempo ad aggiornare tutto l'indice per tutti i documenti
+* ``python manage.py search_index --delete``: elimina completamente l'indice ES
+* ``python manage.py search_index --create``: ricrea lo schema dell'indice ES
+* ``python manage.py search_index --populate``: rigenera tutti i contenuti di ES. Al contrario di reindex_elasticsearch è sincrono quindi impiega qualche minuto per un rebuild completo.
 
+Per brevità si può usare direttamente:
 
-Per ricostruire gli indici da zero bisogna eseguire i seguenti comandi:
+* ``python manage.py search_index --rebuild``: che esegue in sequenza i tre comandi sopra
 
-```
-python manage.py clear_elasticsearch --settings=readthedocs.settings.managed
-python manage.py provision_elasticsearch --settings=readthedocs.settings.managed
-python manage.py reindex_elasticsearch --settings=readthedocs.settings.managed
-```
+### Use di reindex_elasticsearch
+
+`reindex_elasticsearch` assume che model, documento e indice coincidano, cosa non vera per alcune personalizzazioni docsitlia. Per questo motivo `reindex_elasticsearch` emette un'eccezione esplicita quandoviene lanciato
 
 ## Ripulire l'indice ES
 Nel caso in cui si visualizzino nei risultati di ricerca documenti non associati a publisher project 
