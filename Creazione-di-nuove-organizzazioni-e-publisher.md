@@ -11,6 +11,10 @@ Requisiti delle organizzazioni:
 
 Una volta effettuati i passi descritti, l’ente può procedere alle richiesta di approvazione.
 
+#### Completamento procedura e aggiornamento lista documenti
+
+**Successivamente** alla conferma dell'inserimento in docs italia da parte degli amministratori, un utente con appartenenza pubblica all'organizzazione, e permessi sui repository dichiarati nel file `projects_settings.yml`, deve accedere a Docs Italia e aggiornare la lista dei documenti dalla propria dashboard (**https://docs.italia.it/docsitalia/dashboard/import/**) aggiornando la lista stessa dei documenti (usando il pulsante a fianco della dicitura "Filtra repository")
+
 ### Non mi vengono mostrati i repository da importare nella mia dashboard
 
 Per poter importare un documento in Docs Italia la tua partecipazione all'organizzazione del Publisher su GitHub *deve essere pubblica*.
