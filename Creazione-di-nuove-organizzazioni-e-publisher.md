@@ -13,7 +13,7 @@ Una volta effettuati i passi descritti, l’ente può procedere alle richiesta d
 
 #### Completamento procedura e aggiornamento lista documenti
 
-**Successivamente** alla conferma dell'inserimento in docs italia da parte degli amministratori, un utente con appartenenza pubblica all'organizzazione, e permessi sui repository dichiarati nel file `projects_settings.yml`, deve accedere a Docs Italia e aggiornare la lista dei documenti dalla propria dashboard (**https://docs.italia.it/docsitalia/dashboard/import/**) aggiornando la lista stessa dei documenti (usando il pulsante a fianco della dicitura "Filtra repository")
+**Successivamente** alla conferma dell'inserimento in docs italia da parte degli amministratori, un utente con appartenenza pubblica all'organizzazione, e permessi sui repository dichiarati nel file `projects_settings.yml`, deve accedere a Docs Italia e aggiornare la lista dei documenti dalla propria dashboard (**https://docs.italia.it/docsitalia/dashboard/import/**) aggiornando la lista stessa dei documenti (usando il pulsante a fianco della dicitura "Filtra repository" :arrows_counterclockwise: )
 
 ### Non mi vengono mostrati i repository da importare nella mia dashboard
 
