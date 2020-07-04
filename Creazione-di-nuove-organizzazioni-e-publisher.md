@@ -8,6 +8,13 @@ Requisiti delle organizzazioni:
 
 * Per poter importare i repository di una organizzazione un **utente deve rendere pubblica la propria appartenenza all’organizzazione**. Per controllare l’appartenenza bisogna visitare questo indirizzo **https://github.com/orgs/`nome-org`/people** avendo cura di sostituire `nome-org` con il nome della propria organizzazione. L’appartenenza ad una organizzazione è pubblica quando in corrispondenza del proprio nome compare nella tabella la scritta **`Public`** e non `Private`.
 * Per permettere ad un utente membro di importare i repository di una organizzazione nei settings di questa su github sotto `Third-party access` **https://github.com/organizations/`nome-org`/settings/oauth_application_policy** bisogna rimuovere ogni restrizione: come `Policy` ci deve essere **`No restrictions`**.
+* In alternativa a quest'ultimo passaggio, è possibile dare i permessi esclusivamente all'applicazione "Docs Italia" con i seguenti passaggi:
+
+   * un utente dell'organizzazione github da attivare effettua il login su "Docs Italia" con il proprio account github
+   * successivamente lo stesso utente accede alla lista delle proprie appicazioni abilitate **https://github.com/settings/applications#authorized**
+   * seleziona l'applicazione "Docs Italia"
+   * nella lista dei permessi dell'applicazione sulle proprie organizzazioni seleziona "Grant" o "Request" sull'organizzazione da abilitare a seconda dei propri livelli di permesso sull'organizzazione
+   * nel caso si possa richiedere solo il request, un amministratore dell'organizzazione deve approvare la richiesta dalla pagina **https://github.com/organizations/`nome-org`/settings/oauth_application_policy**
 
 Una volta effettuati i passi descritti, l’ente può procedere alle richiesta di approvazione.
 
